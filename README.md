@@ -13,4 +13,4 @@ I build practical offline tools for independent workers and small teams.
 - Works on Windows, macOS and Linux with compatible spreadsheet apps
 - Includes a quick-start guide and single-user commercial license
 
-[View Freelancer Ledger](https://naicongh.gumroad.com/l/freelancer-ledger)
+[Download the free Excel sample](https://naicong10.github.io/freelancer-ledger-site/samples/Freelancer-Ledger-Sample.xlsx) · [Get the full version for $13](https://naicongh.gumroad.com/l/freelancer-ledger)
